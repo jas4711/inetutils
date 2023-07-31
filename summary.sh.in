@@ -19,6 +19,9 @@
 
 # Template for printing a summary of program configurations.
 
+enable_arp=@enable_arp@
+arp_BUILD=@arp_BUILD@
+arp_PROPS="@arp_PROPS@"
 enable_dnsdomainname=@enable_dnsdomainname@
 dnsdomainname_BUILD=@dnsdomainname_BUILD@
 dnsdomainname_PROPS="@dnsdomainname_PROPS@"
@@ -105,12 +108,16 @@ uucpd_PROPS="@uucpd_PROPS@"
 cat <<EOT
 Summary of build decisions:
 
-  Clients:
+  Tools:
 
+    arp            ${enable_arp}
     dnsdomainname  ${enable_dnsdomainname}
-    ftp            ${enable_ftp}${ftp_BUILD:+  $ftp_PROPS}
     hostname       ${enable_hostname}
     ifconfig       ${enable_ifconfig}
+
+  Clients:
+
+    ftp            ${enable_ftp}${ftp_BUILD:+  $ftp_PROPS}
     logger         ${enable_logger}
     ping           ${enable_ping}${ping_BUILD:+  $ping_PROPS}
     ping6          ${enable_ping6}${ping6_BUILD:+  $ping_PROPS}

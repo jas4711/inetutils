@@ -104,6 +104,7 @@ IU_ENABLE_SERVER(telnetd)
 IU_ENABLE_SERVER(tftpd)
 IU_ENABLE_SERVER(uucpd)
 
+IU_ENABLE_CLIENT(arp)
 IU_ENABLE_CLIENT(ftp)
 IU_ENABLE_CLIENT(dnsdomainname)
 IU_ENABLE_CLIENT(hostname)
@@ -973,6 +974,7 @@ libtelnet/Makefile
 libicmp/Makefile
 libls/Makefile
 src/Makefile
+arp/Makefile
 telnet/Makefile
 telnetd/Makefile
 ftp/Makefile

@@ -100,3 +100,4 @@ PATH_TTY	c /dev/tty
 PATH_UUCICO	x $(libexecdir)/uucp/uucico search:uucp/uucico:/usr/libexec:/usr/lib:/usr/etc:/etc
 PATH_HEQUIV	<netdb.h> /etc/hosts.equiv $(sysconfdir)/hosts.equiv
 PATH_PROCNET_DEV /proc/net/dev no
+PATH_PROCNET_ARP /proc/net/arp no

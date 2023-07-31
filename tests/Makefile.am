@@ -31,6 +31,10 @@ check_PROGRAMS = localhost readutmp runtime-ipv6 test-snprintf waitdaemon
 
 dist_check_SCRIPTS = utmp.sh
 
+if ENABLE_arp
+dist_check_SCRIPTS += arp.sh
+endif
+
 if ENABLE_inetd
 check_PROGRAMS += addrpeek tcpget
 endif
